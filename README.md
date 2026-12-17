@@ -23,7 +23,7 @@ I make tiny, typed tools for AI agents - Cursor extensions, MCP servers, and Typ
 </td>
 <td width="50%" valign="top">
 
-**[Dibbur](https://github.com/ofershap/dibbur)** – Offline Hebrew and Arabic dictation for Mac. Speak anywhere; text appears as you type.
+**[Dibbur](https://github.com/ofershap/dibbur)** – Offline Hebrew dictation for Mac. Speak anywhere; text appears as you type.
 
 <a href="https://github.com/ofershap/dibbur"><img src="https://raw.githubusercontent.com/ofershap/dibbur/main/assets/logo.png" width="100%" /></a>
 
