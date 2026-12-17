@@ -16,9 +16,9 @@ I make tiny, typed tools for AI agents - Cursor extensions, MCP servers, and Typ
 <tr>
 <td width="50%" valign="top">
 
-**[GitShow](https://gitshow.dev)** – Turn any GitHub profile URL into a polished developer portfolio.
+**[Genie Floorplan](https://github.com/ofershap/genie-floorplan)** – Control lights and shutters from an interactive floor plan in Home Assistant.
 
-<a href="https://gitshow.dev/ofershap"><img src="https://raw.githubusercontent.com/ofershap/gitshow/main/assets/preview.png" width="100%" /></a>
+<a href="https://ofershap.github.io/genie-floorplan/"><img src="https://raw.githubusercontent.com/ofershap/genie-floorplan/main/docs/screens/release-hero.png" alt="Try the Genie Floorplan live demo" width="100%" /></a>
 
 </td>
 <td width="50%" valign="top">
