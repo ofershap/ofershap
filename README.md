@@ -16,9 +16,9 @@ I make tiny, typed tools for AI agents - Cursor extensions, MCP servers, and Typ
 <tr>
 <td width="50%" valign="top">
 
-**[Genie Floorplan](https://github.com/ofershap/genie-floorplan)** – Control lights and shutters from an interactive floor plan in Home Assistant.
+**[Genie FloorWish](https://github.com/ofershap/genie-floorplan)** · Tap lights and move shutters on a 3D floor plan for Home Assistant. [Try the live demo](https://ofershap.github.io/genie-floorplan/)
 
-<a href="https://ofershap.github.io/genie-floorplan/"><img src="https://raw.githubusercontent.com/ofershap/ofershap/a12b0a18119f10476843b552fc1ef76260bad5bd/assets/genie-preview.svg" alt="Try the Genie Floorplan live demo" width="100%" /></a>
+<a href="https://ofershap.github.io/genie-floorplan/"><img src="https://raw.githubusercontent.com/ofershap/ofershap/main/assets/genie-preview.svg" alt="Try the Genie FloorWish live demo" width="100%" /></a>
 
 </td>
 <td width="50%" valign="top">
