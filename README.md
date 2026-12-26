@@ -32,18 +32,18 @@ I make tiny, typed tools for AI agents - Cursor extensions, MCP servers, and Typ
 <tr>
 <td width="50%" valign="top">
 
-**[Context Snack](https://github.com/ofershap/context-snack)** – Changelogs, AI news, and Hacker News while your Cursor agent works.
-
-<a href="https://github.com/ofershap/context-snack"><img src="https://raw.githubusercontent.com/ofershap/context-snack/main/assets/demo.gif" width="100%" /></a>
-
-</td>
-<td width="50%" valign="top">
-
 **[Real Browser MCP](https://github.com/ofershap/real-browser-mcp)** – Let AI agents use your real Chrome. Trusted by 12K+ weekly users.
 
 <br/>
 
 <a href="https://github.com/ofershap/real-browser-mcp"><img src="https://raw.githubusercontent.com/ofershap/real-browser-mcp/main/assets/preview.png" width="100%" /></a>
+
+</td>
+<td width="50%" valign="top">
+
+**[WhatsApp for AI Agents](https://github.com/ofershap/WhatsApp-Muse-connection-guide)** · Connect AI agents to your personal WhatsApp for group summaries, message filtering, and alerts.
+
+<a href="https://github.com/ofershap/WhatsApp-Muse-connection-guide"><img src="https://raw.githubusercontent.com/ofershap/WhatsApp-Muse-connection-guide/main/assets/banner.svg" alt="WhatsApp for AI Agents" width="100%" /></a>
 
 </td>
 </tr>
@@ -73,9 +73,9 @@ I make tiny, typed tools for AI agents - Cursor extensions, MCP servers, and Typ
 </td>
 <td width="50%" valign="top">
 
-**[README Builder](https://ofershap.github.io/readme-builder)** – Visual README editor with live GitHub-flavored preview.
+**[Context Snack](https://github.com/ofershap/context-snack)** – Changelogs, AI news, and Hacker News while your Cursor agent works.
 
-<a href="https://ofershap.github.io/readme-builder"><img src="https://raw.githubusercontent.com/ofershap/readme-builder/main/assets/screenshot.png" width="100%" /></a>
+<a href="https://github.com/ofershap/context-snack"><img src="https://raw.githubusercontent.com/ofershap/context-snack/main/assets/demo.gif" width="100%" /></a>
 
 </td>
 </tr>
